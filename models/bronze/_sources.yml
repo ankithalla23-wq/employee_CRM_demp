@@ -9,6 +9,15 @@ sources:
     tables:
       - name: employees
         identifier: EMPLOYEES
+        config:
+          freshness:
+              warn_after:
+                  count: 1
+                  period: minute
+              error_after:
+                  count: 2
+                  period: minute
+              loaded_at_field: UPDATED_AT
 
       - name: departments
         identifier: DEPARTMENTS
