@@ -10,6 +10,7 @@ snapshot-paths: ["snapshots"]
 macro-paths: ["macros"]
 test-paths: ["tests"]
 
+
 models:
   employee_crm_dbt:
     bronze:
